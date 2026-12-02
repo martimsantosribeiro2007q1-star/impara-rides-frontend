@@ -1,0 +1,13 @@
+{
+  "name": "ipmaia-rides-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Protótipo IPMAIA Rides — SPA React + Página de Apresentação HTML/CSS/JS + API Express",
+  "scripts": {
+    "install:all": "npm --prefix api install && npm --prefix frontend install",
+    "dev:api": "npm --prefix api run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview"
+  }
+}

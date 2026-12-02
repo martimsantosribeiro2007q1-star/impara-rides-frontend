@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Página de apresentação do IPMAIA Rides desenvolvida em HTML semântico, CSS próprio (mobile-first, Flexbox e Grid) e JavaScript sem framework."
+    />
+    <title>IPMAIA Rides — Página de Apresentação</title>
+    <link rel="stylesheet" href="./landing.css" />
+    <script src="./landing.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Saltar para o conteúdo principal</a>
+
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a class="brand" href="./apresentacao.html">
+          <span class="brand__mark" aria-hidden="true">IR</span>
+          <span>IPMAIA Rides</span>
+        </a>
+        <nav aria-label="Navegação da página de apresentação">
+          <ul class="nav-list">
+            <li><a href="#objetivo">Objetivo</a></li>
+            <li><a href="#multimidia">Apresentação Áudio</a></li>
+            <li><a href="#simulador">Simulador</a></li>
+            <li><a href="./" class="btn btn--primary btn--sm">Abrir Aplicação React</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow">Programação Web (Front-End) · Projeto M3</p>
+            <h1>Mobilidade partilhada e sustentável para o campus do IPMAIA</h1>
+            <p>
+              O <strong>IPMAIA Rides</strong> liga estudantes, docentes e funcionários que fazem
+              deslocações diárias semelhantes de e para o Castêlo da Maia — reduzindo despesas,
+              trânsito e pegada ecológica.
+            </p>
+            <div class="hero__actions">
+              <a href="./" class="btn btn--primary">Entrar no Protótipo React</a>
+              <a href="#simulador" class="btn btn--ghost">Calcular poupança</a>
+            </div>
+          </div>
+
+          <aside class="hero__panel" aria-label="Indicadores de impacto do projeto">
+            <h2>Impacto esperado no campus</h2>
+            <ul class="metric-list">
+              <li>
+                <strong>-50%</strong>
+                <span>no custo médio diário com 2 ou mais ocupantes</span>
+              </li>
+              <li>
+                <strong>120 g/km</strong>
+                <span>de CO₂ evitados por cada carro retirado da estrada</span>
+              </li>
+              <li>
+                <strong>100%</strong>
+                <span>focado na comunidade académica do IPMAIA</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="objetivo" class="section">
+        <div class="container">
+          <h2>Como funciona a plataforma</h2>
+          <p class="section__intro">
+            Esta página foi construída em HTML semântico e CSS próprio (mobile-first, Flexbox e
+            Grid), sem React e sem frameworks CSS.
+          </p>
+
+          <div class="cards-grid">
+            <article class="feature-card">
+              <h3>1. Publicação rápida</h3>
+              <p>
+                Condutores registam origem, destino, horário, lugares livres e contributo justo por
+                ocupante.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>2. Pesquisa e reserva</h3>
+              <p>
+                Passageiros filtram viagens disponíveis, consultam detalhes do trajeto e reservam
+                lugar com confirmação imediata.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>3. Comunidade segura</h3>
+              <p>
+                Autenticação por token associada a contas institucionais e transparência nos dados
+                do trajeto.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="multimidia" class="section section--tinted">
+        <div class="container media-layout">
+          <div>
+            <h2>Apresentação em áudio com legendas e transcrição</h2>
+            <p>
+              Ouve o resumo do projeto IPMAIA Rides (requisito R2: elemento multimédia com ficheiro
+              <code>WebVTT</code> e transcrição acessível).
+            </p>
+          </div>
+
+          <div class="media-card">
+            <audio controls preload="metadata" aria-label="Áudio de apresentação do IPMAIA Rides">
+              <source src="./media/apresentacao-ipmaia-rides.m4a" type="audio/mp4" />
+              <track
+                kind="captions"
+                src="./media/apresentacao-ipmaia-rides.vtt"
+                srclang="pt"
+                label="Português"
+                default
+              />
+              O teu navegador não suporta a reprodução de áudio HTML5.
+            </audio>
+
+            <details class="transcript">
+              <summary>Ler transcrição completa do áudio</summary>
+              <p>
+                «Bem-vindo ao IPMAIA Rides, a plataforma de partilha de viagens para a comunidade
+                académica do Instituto Politécnico da Maia. Partilha trajetos de e para o campus,
+                reduz custos de combustível e diminui as emissões de dióxido de carbono. Experimenta
+                o simulador nesta página ou abre a aplicação em React.»
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="simulador" class="section">
+        <div class="container">
+          <h2>Simulador de poupança (JavaScript sem framework)</h2>
+          <p class="section__intro">
+            Funcionalidade implementada em JavaScript puro com manipulação de DOM, eventos e
+            validação de formulário (requisito R3).
+          </p>
+
+          <div class="simulator-grid">
+            <form id="savings-form" class="sim-card" novalidate>
+              <h3>Estima a tua poupança semanal</h3>
+
+              <div class="form-field">
+                <label for="sim-origin">Zona de partida</label>
+                <input
+                  id="sim-origin"
+                  name="origin"
+                  type="text"
+                  required
+                  placeholder="Ex.: Porto, Matosinhos, Gaia"
+                  value="Porto (Trindade)"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="sim-distance">Distância de ida (km)</label>
+                <input
+                  id="sim-distance"
+                  name="distance"
+                  type="number"
+                  min="1"
+                  max="200"
+                  required
+                  value="16"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="sim-occupants">Total de ocupantes no carro (2 a 5)</label>
+                <input
+                  id="sim-occupants"
+                  name="occupants"
+                  type="number"
+                  min="2"
+                  max="5"
+                  required
+                  value="3"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="sim-days">Dias por semana no campus (1 a 6)</label>
+                <input
+                  id="sim-days"
+                  name="days"
+                  type="number"
+                  min="1"
+                  max="6"
+                  required
+                  value="4"
+                />
+              </div>
+
+              <p id="sim-error" class="form-error" role="alert" hidden></p>
+
+              <button type="submit" class="btn btn--primary">Calcular poupança</button>
+            </form>
+
+            <div class="sim-card sim-card--output" aria-live="polite" id="sim-result">
+              <h3>Resultado estimado</h3>
+              <p class="sim-summary" id="sim-summary">
+                Preenche o formulário e carrega em <strong>Calcular poupança</strong> para ver o
+                custo partilhado e o CO₂ evitado.
+              </p>
+              <dl class="sim-metrics">
+                <div>
+                  <dt>Custo individual / semana (sozinho)</dt>
+                  <dd id="metric-solo">—</dd>
+                </div>
+                <div>
+                  <dt>Custo individual / semana (partilhado)</dt>
+                  <dd id="metric-shared">—</dd>
+                </div>
+                <div>
+                  <dt>Poupança mensal estimada</dt>
+                  <dd id="metric-monthly">—</dd>
+                </div>
+                <div>
+                  <dt>CO₂ evitado por mês</dt>
+                  <dd id="metric-co2">—</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>IPMAIA Rides · Página de apresentação (HTML semântico, CSS próprio e JS puro)</p>
+        <a href="./">Ir para a SPA em React →</a>
+      </div>
+    </footer>
+  </body>
+</html>

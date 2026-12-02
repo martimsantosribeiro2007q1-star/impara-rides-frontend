@@ -1,0 +1,80 @@
+{
+  "rides": [
+    {
+      "id": 1,
+      "origin": "Porto (Trindade)",
+      "destination": "IPMAIA Campus (Castêlo da Maia)",
+      "departureTime": "2026-12-03T08:15",
+      "pricePerSeat": 1.5,
+      "maxSeats": 3,
+      "passengers": [
+        { "userId": 2, "name": "Inês Ferreira" }
+      ],
+      "vehicle": "Renault Clio (Gasolina)",
+      "meetingPoint": "Junto à saída principal do Metro da Trindade",
+      "notes": "Saída pontual às 08h15. Aceito mochilas na bagageira.",
+      "distanceKm": 16,
+      "ownerId": 1,
+      "ownerName": "Martim Ribeiro",
+      "ownerPhone": "912345678",
+      "createdAt": "2026-12-01T18:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "origin": "Matosinhos Sul",
+      "destination": "IPMAIA Campus (Castêlo da Maia)",
+      "departureTime": "2026-12-03T08:40",
+      "pricePerSeat": 1.8,
+      "maxSeats": 4,
+      "passengers": [],
+      "vehicle": "Peugeot e-208 (Elétrico)",
+      "meetingPoint": "Rotunda da Anémona / Paragem de autocarro",
+      "notes": "Viagem 100% elétrica. Passo pela Via Norte.",
+      "distanceKm": 19,
+      "ownerId": 2,
+      "ownerName": "Inês Ferreira",
+      "ownerPhone": "934567890",
+      "createdAt": "2026-12-01T19:10:00.000Z"
+    },
+    {
+      "id": 3,
+      "origin": "IPMAIA Campus (Castêlo da Maia)",
+      "destination": "Vila Nova de Gaia (El Corte Inglés)",
+      "departureTime": "2026-12-03T18:00",
+      "pricePerSeat": 2.0,
+      "maxSeats": 3,
+      "passengers": [
+        { "userId": 1, "name": "Martim Ribeiro" },
+        { "userId": 2, "name": "Inês Ferreira" }
+      ],
+      "vehicle": "Volkswagen Golf (Gasóleo)",
+      "meetingPoint": "Parque de estacionamento sul do campus",
+      "notes": "Paragem rápida na Estação de Campanhã se necessário.",
+      "distanceKm": 23,
+      "ownerId": 3,
+      "ownerName": "Diogo Silva",
+      "ownerPhone": "965432109",
+      "createdAt": "2026-12-01T20:05:00.000Z"
+    },
+    {
+      "id": 4,
+      "origin": "Maia Centro (Fórum da Maia)",
+      "destination": "IPMAIA Campus (Castêlo da Maia)",
+      "departureTime": "2026-12-04T09:00",
+      "pricePerSeat": 1.0,
+      "maxSeats": 2,
+      "passengers": [
+        { "userId": 1, "name": "Martim Ribeiro" },
+        { "userId": 3, "name": "Diogo Silva" }
+      ],
+      "vehicle": "Toyota Yaris (Híbrido)",
+      "meetingPoint": "Frente à estação de Metro Fórum Maia",
+      "notes": "Trajeto curto de 12 minutos.",
+      "distanceKm": 8,
+      "ownerId": 2,
+      "ownerName": "Inês Ferreira",
+      "ownerPhone": "934567890",
+      "createdAt": "2026-12-02T08:00:00.000Z"
+    }
+  ]
+}
